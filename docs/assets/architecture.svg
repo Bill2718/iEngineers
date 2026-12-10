@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 650" width="1280" height="650" role="img" aria-labelledby="title desc">
+  <title id="title">iEngineers 总体架构</title>
+  <desc id="desc">DeepSeek Harness 中的 iEngineers 工作台为业务、设计、开发和测试提供入口。iEngineers 服务核对身份、管理交付和知识版本，在 PostgreSQL 中保存记录。企业单点登录提供身份，GitLab 和 CI 提供合入、检查和测试库结构快照，WeKnora 提供知识检索。合入后生成、核验并发布新版知识。</desc>
+  <rect x="1" y="1" width="1278" height="648" rx="23" fill="#F6FAFB" stroke="#D9E5E9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <path d="M44 49H76M60 33V65" fill="none" stroke="#007C69" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="60" cy="49" r="7" fill="#007C69" stroke="#F6FAFB" stroke-width="3"/>
+    <text x="91" y="59" fill="#132D41" font-size="31" font-weight="700">iEngineers 总体架构</text>
+    <text x="44" y="102" fill="#3A5261" font-size="20">在工作台办理交付，代码合入后更新系统知识</text>
+
+    <rect x="44" y="134" width="296" height="360" rx="16" fill="#FFFFFF" stroke="#D9E5E9" stroke-width="2"/>
+    <rect x="399" y="134" width="435" height="360" rx="16" fill="#15384B"/>
+    <rect x="894" y="134" width="342" height="360" rx="16" fill="#FFFFFF" stroke="#D9E5E9" stroke-width="2"/>
+
+    <text x="65" y="172" fill="#006C5A" font-size="17" font-weight="700">工作台</text>
+    <text x="65" y="211" fill="#132D41" font-size="27" font-weight="700">DeepSeek Harness</text>
+    <text x="65" y="240" fill="#3A5261" font-size="18">iEngineers 插件与阶段会话</text>
+    <path d="M65 270H317" stroke="#E1EAED" stroke-width="2"/>
+    <circle cx="74" cy="303" r="5" fill="#007C69"/>
+    <circle cx="74" cy="342" r="5" fill="#007C69"/>
+    <circle cx="74" cy="381" r="5" fill="#007C69"/>
+    <circle cx="74" cy="420" r="5" fill="#007C69"/>
+    <text x="92" y="310" fill="#263E4E" font-size="20">按系统查知识</text>
+    <text x="92" y="349" fill="#263E4E" font-size="20">逐题确认需求</text>
+    <text x="92" y="388" fill="#263E4E" font-size="20">评审方案与交接</text>
+    <text x="92" y="427" fill="#263E4E" font-size="20">验收并查看进展</text>
+    <text x="65" y="471" fill="#526976" font-size="16">业务 · 应用设计 · 开发 · 测试</text>
+
+    <text x="428" y="172" fill="#8CE9CF" font-size="17" font-weight="700">权限与交付管理</text>
+    <text x="428" y="211" fill="#FFFFFF" font-size="28" font-weight="700">iEngineers 服务</text>
+    <path d="M428 233H806" stroke="#426175" stroke-width="2"/>
+    <circle cx="438" cy="261" r="5" fill="#8CE9CF"/>
+    <circle cx="438" cy="300" r="5" fill="#8CE9CF"/>
+    <circle cx="438" cy="339" r="5" fill="#8CE9CF"/>
+    <text x="457" y="268" fill="#FFFFFF" font-size="20">核对身份、角色和系统权限</text>
+    <text x="457" y="307" fill="#FFFFFF" font-size="20">保存确认记录和交付物版本</text>
+    <text x="457" y="346" fill="#FFFFFF" font-size="20">核验合入证据并发布新版知识</text>
+    <rect x="428" y="376" width="377" height="88" rx="9" fill="#275067"/>
+    <text x="447" y="409" fill="#FFFFFF" font-size="20" font-weight="700">PostgreSQL</text>
+    <text x="785" y="408" text-anchor="end" fill="#D8E8EF" font-size="15">独立业务库</text>
+    <text x="447" y="439" fill="#D8E8EF" font-size="17">交付台账 · 任务状态 · 生效知识版本</text>
+
+    <text x="916" y="172" fill="#006C5A" font-size="17" font-weight="700">外部系统</text>
+    <rect x="916" y="192" width="298" height="84" rx="9" fill="#EDF6F5"/>
+    <text x="933" y="225" fill="#132D41" font-size="21" font-weight="700">企业单点登录</text>
+    <text x="933" y="251" fill="#3A5261" font-size="17">通过 OIDC 提供用户身份</text>
+    <rect x="916" y="288" width="298" height="84" rx="9" fill="#EDF6F5"/>
+    <text x="933" y="321" fill="#132D41" font-size="21" font-weight="700">GitLab 与 CI</text>
+    <text x="933" y="347" fill="#3A5261" font-size="17">提交、检查和测试库结构快照</text>
+    <rect x="916" y="384" width="298" height="84" rx="9" fill="#EDF6F5"/>
+    <text x="933" y="417" fill="#132D41" font-size="21" font-weight="700">WeKnora</text>
+    <text x="933" y="443" fill="#3A5261" font-size="17">知识解析、索引与检索</text>
+
+    <g fill="none" stroke="#5F7B86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M347 277H391 M382 272L391 277L382 282"/>
+      <path d="M887 231H842 M851 226L842 231L851 236"/>
+      <path d="M842 330H887 M851 325L842 330L851 335 M878 325L887 330L878 335"/>
+      <path d="M842 426H887 M851 421L842 426L851 431 M878 421L887 426L878 431"/>
+    </g>
+
+    <rect x="44" y="522" width="1192" height="91" rx="13" fill="#E8F4F0"/>
+    <text x="65" y="575" fill="#006C5A" font-size="20" font-weight="700">知识如何更新</text>
+    <g fill="#173747" font-size="19" font-weight="600">
+      <text x="259" y="575" text-anchor="middle">代码合入</text>
+      <text x="512" y="575" text-anchor="middle">生成知识候选稿</text>
+      <text x="788" y="575" text-anchor="middle">解析核验并发布</text>
+      <text x="1109" y="575" text-anchor="middle">查询可见的新知识</text>
+    </g>
+    <g fill="none" stroke="#5F7B86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M337 568H412 M403 563L412 568L403 573"/>
+      <path d="M609 568H684 M675 563L684 568L675 573"/>
+      <path d="M899 568H977 M968 563L977 568L968 573"/>
+    </g>
+  </g>
+</svg>
